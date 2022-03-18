@@ -9,6 +9,9 @@ L'état du jeu est contrôlé par les tableaux représentants les joueurs. Il y 
 - pseudo du joueur
 - emplacement sur l'affichage
 
+![image](https://user-images.githubusercontent.com/55787605/159027592-c54815f2-6818-472e-859f-fcba8aeda3ce.png)
+
+
 # Fonctions principales
 ## Client
 ## Serveur

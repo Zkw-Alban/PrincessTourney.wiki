@@ -22,6 +22,9 @@ Les cartes sont aussi représentées sous forme de tableau.
 ![image](https://user-images.githubusercontent.com/55787605/159030780-6599f073-e449-417d-8e0d-5912c645d3e3.png)
 
 La carte "NOCARD" avec l'id -1 sert à représenter l'absence de carte et permet un affichage spécifique. Cette carte n'est jamais dans le paquet.
+
+Au début de la partie, les 21 cartes sont placées dans le paquet (appelé DECK, voir la répartition des cartes dans le manuel utilisateur) et une carte en est enlevée. Le DECK est lui même une liste contenant les différentes cartes. Au début de la partie, le DECK est mélangé selon l'algorithme de Fisher-Yates pour garantir un tri aléatoire. Chaque fois qu'un joueur pioche une carte, la première carte du DECK disparaît de celui-ci et apparaît dans la main du joueur.
+
 # Fonctions principales
 ## Client
 ## Serveur

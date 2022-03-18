@@ -1,7 +1,7 @@
 # Objets
 Tous les objets décris ci-dessous sont en réalité des tableaux. Chaque entrée de ces tableaux a une signification particulière ce sens doit être gardé.
 ## Joueurs
-L'état du jeu est contrôlé par les tableaux représentants les joueurs. Il y a un grand tableau contenant tous les joueurs de partie. Chaque joueur est définit par 7 attributs :
+L'état du jeu est contrôlé par un tableau représentant les joueurs. C'est ce tableau (lsiteJoueurs) qui est envoyé aux clients pour qu'ils puissent actualiser le jeu. Il y a un grand tableau contenant tous les joueurs de partie. Chaque joueur est définit par 7 attributs :
 - id du joueur (allant de 0 à 4)
 - statut (1 = en vie, 0 = mort) 
 - main du joueur (les 2 cartes qu'il possède)
@@ -12,9 +12,16 @@ L'état du jeu est contrôlé par les tableaux représentants les joueurs. Il y 
 
 ![image](https://user-images.githubusercontent.com/55787605/159028990-c10d731b-a1c9-4081-9888-b6ca7b55d909.png)
 
-
 ## Cartes
+Les cartes sont aussi représentées sous forme de tableau.
+- id carte (représente aussi la puissance de la carte)
+- image (lien vers l'image dans le serveur)
+- nom 
+- description
 
+![image](https://user-images.githubusercontent.com/55787605/159030780-6599f073-e449-417d-8e0d-5912c645d3e3.png)
+
+La carte "NOCARD" avec l'id -1 sert à représenter l'absence de carte et permet un affichage spécifique. Cette carte n'est jamais dans le paquet.
 # Fonctions principales
 ## Client
 ## Serveur

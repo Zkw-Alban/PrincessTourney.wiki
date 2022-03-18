@@ -13,16 +13,16 @@ La partie peut se terminer de deux façons :
 ## Installation du jeu
 
 Le jeu est composé de 21 cartes comme suit :
-- 2x Espionne
-- 6x Garde
-- 2x Prêtre
-- 2x Baron
-- 2x Servante
-- 2x Prince
-- 2x Chancelier
-- 1x Roi
-- 1x Comtesse
-- 1x Princesse
+- 2x Espionne (Force: 0, Effet: Si vous êtes le seul joueur encore en vie en fin de partie à avoir jouer ou défausser une Espionne, vous gagnez un point)
+- 6x Garde (Force: 1, Effet: Devinez la carte d'un autre joueur pour l'éliminer (vous ne pouvez pas citer le Garde).)
+- 2x Prêtre (Force: 2, Effet: Regardez la main d'un joueur de votre choix. La carte du joueur ciblé s'affichera dans le chat.)
+- 2x Baron (Force: 3, Effet: Comparez la carte de votre main avec celle d'un adversaire. Celui qui a la carte la plus faible est éliminé.)
+- 2x Servante (Force: 4, Effet: Aucun joueur ne peut vous cibler ce tour-ci.)
+- 2x Prince (Force: 5, Effet: Défaussez la carte d'un joueur (y compris vous-même). Le joueur qui a défaussé pioche.) *NOTE: Si il n'y a aucune carte dans le paquet, récupérez la carte mise de côté au début du jeu*
+- 2x Chancelier (Force: 6, Effet: Piochez la première carte du paquet et rejouez.) *NOTE: Si il n'y a aucune carte dans le paquet, récupérez la carte mise de côté au début du jeu*
+- 1x Roi (Force: 7, Effet: Échangez votre carte avec un autre joueur.)
+- 1x Comtesse (Force: 8, Effet: Si vous possédez un Prince (5) ou un Roi (7), vous devez jouer la Comtesse.)
+- 1x Princesse (Force: 9, Effet: Si cette carte est jouée ou défaussée, son propriétaire est éliminé.)
 
 Au début de la partie, une carte au hasard est mise de côté puis chaque joueur reçoit une carte. Le premier joueur peut alors piocher et jouer sa première carte pour commencer effectivement la partie.
 

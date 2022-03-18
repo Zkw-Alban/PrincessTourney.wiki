@@ -1,5 +1,5 @@
 # Objets
-
+##Joueurs
 L'état du jeu est contrôlé par les tableaux représentants les joueurs. Il y a un grand tableau contenant tous les joueurs de partie. Chaque joueur est définit par 7 attributs :
 - id du joueur (allant de 0 à 4)
 - statut (1 = en vie, 0 = mort) 
@@ -10,7 +10,7 @@ L'état du jeu est contrôlé par les tableaux représentants les joueurs. Il y 
 - emplacement sur l'affichage
 
 ![image](https://user-images.githubusercontent.com/55787605/159027592-c54815f2-6818-472e-859f-fcba8aeda3ce.png)
-
+## Cartes
 
 # Fonctions principales
 ## Client

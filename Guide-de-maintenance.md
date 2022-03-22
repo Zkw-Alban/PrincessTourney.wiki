@@ -1,7 +1,7 @@
 # Objets
 Tous les objets décris ci-dessous sont en réalité des tableaux. Chaque entrée de ces tableaux a une signification particulière ce sens doit être gardé.
 ## Joueurs
-L'état du jeu est contrôlé par un tableau représentant les joueurs. C'est ce tableau (lsiteJoueurs) qui est envoyé aux clients pour qu'ils puissent actualiser le jeu. Il y a un grand tableau contenant tous les joueurs de partie. Chaque joueur est définit par 7 attributs :
+L'état du jeu est contrôlé par un tableau représentant les joueurs. C'est ce tableau (listeJoueurs) qui est envoyé aux clients pour qu'ils puissent actualiser le jeu. Il y a un grand tableau contenant tous les joueurs de partie. Chaque joueur est définit par 7 attributs :
 - id du joueur (allant de 0 à 4)
 - statut (1 = en vie, 0 = mort) 
 - main du joueur (les 2 cartes qu'il possède, il existe l'emplacement 0 (gauche) et 1 (droite))

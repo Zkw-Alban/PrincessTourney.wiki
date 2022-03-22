@@ -41,3 +41,5 @@ Au début de la partie, les 21 cartes sont placées dans le paquet (appelé DECK
 - **getPlayerFromName(name)** : _name : nom du joueur en chaîne de caractères._ Retrouve l'id du Joueur associé au nom (Joueur[0]).
 
 # Communications client-server
+
+# Déroulement de la partie d'un point de vue technique

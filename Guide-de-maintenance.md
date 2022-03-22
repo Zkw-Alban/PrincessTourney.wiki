@@ -37,5 +37,7 @@ Au début de la partie, les 21 cartes sont placées dans le paquet (appelé DECK
 - **checkVictory()** : détermine quel(s) joueur(s) ont gagné la partie. Renvoie la variable globale winner avec le nom du/des vainqueur(s).
 - **jouer(joueur, carteJouee, emplacement, joueurCible, roleCible)** : _joueur : objet Joueur, carteJouee : objet Carte, emplacement : 0 ou 1, joueurCible : entier allant de 0 à 4, roleCible : nom de la carte ciblée (ex. : "Espionne", "Roi", "Prince")._ Vérifie que les conditions pour jouer la carte sélectionnée sont valides. Les effets de la cartes sont ensuite appliqués. Cette fonction appelle validerJouer(), puis checkVictory() et tourSuivant().
 - **validerJouer(joueur, carteJouee, emplacement)** : _joueur : objet Joueur, carteJouee : objet Carte, emplacement : 0 ou 1._ Historise la carte jouée (Joueur[3] et [4]) et vide son emplacement source.
+- **newGame(nbJoueurs)** : _nbJoueurs : nombre entier (non utilisé pour le moment)._ Commence une nouvelle partie en réinitialisant toutes les variables.
+- **getPlayerFromName(name)** : _name : nom du joueur en chaîne de caractères._ Retrouve l'id du Joueur associé au nom (Joueur[0]).
 
 # Communications client-server

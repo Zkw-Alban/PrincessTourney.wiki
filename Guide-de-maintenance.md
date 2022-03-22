@@ -29,13 +29,13 @@ Au début de la partie, les 21 cartes sont placées dans le paquet (appelé DECK
 ## Client
 ## Serveur
 
-- **InitDeck()** : réinitialise le DECK avec les 21 cartes à l'intérieur et renvoie le DECK mélangé dans la variable globale DECK. Utilisé lorsqu'une nouvelle partie est lancée.
-- **TourSuivant()** : une fois qu'un joueur a achevé son tour, vérifie qui est le prochain joueur à jouer et met  à jour la variable globale tourActuel. tourActuel contient un objet Joueur.
+- **initDeck()** : réinitialise le DECK avec les 21 cartes à l'intérieur et renvoie le DECK mélangé dans la variable globale DECK. Utilisé lorsqu'une nouvelle partie est lancée.
+- **tourSuivant()** : une fois qu'un joueur a achevé son tour, vérifie qui est le prochain joueur à jouer et met  à jour la variable globale tourActuel. tourActuel contient un objet Joueur.
 - **getCard(idCard, emplacement, joueur)** : _idCard : entier, emplacement : entier (0 ou 1), joueur : objet Joueur._ Assigne au joueur donné la carte donnée à l'emplacement donné.
 - **getCardInHand(joueur)** : _joueur : objet Joueur_. Renvoie la carte que le joueur donné a en main.
 - **pioche(joueur)** : _joueur : objet Joueur_. Enlève la première carte du DECK et l'assigne à l'emplacement vide dans la main du joueur (ou la main gauche (emplacement 0) si aucune carte n'est en main).
 - **checkVictory()** : détermine quel(s) joueur(s) ont gagné la partie. Renvoie la variable globale winner avec le nom du/des vainqueur(s).
-- **jouer(joueur, carteJouee, emplacement, joueurCible, roleCible)** : _joueur : objet Joueur, carteJouee : objet Carte, emplacement : 0 ou 1, joueurCible : entier allant de 0 à 4, roleCible : nom de la carte ciblée (ex. : "Espionne", "Roi", "Prince")._
-- **validerJouer(joueur, carteJouee, emplacement)** : _joueur : objet Joueur, carteJouee : objet Carte, emplacement : 0 ou 1._ Historise la carte jouée et vide son emplacement source.
+- **jouer(joueur, carteJouee, emplacement, joueurCible, roleCible)** : _joueur : objet Joueur, carteJouee : objet Carte, emplacement : 0 ou 1, joueurCible : entier allant de 0 à 4, roleCible : nom de la carte ciblée (ex. : "Espionne", "Roi", "Prince")._ Vérifie que les conditions pour jouer la carte sélectionnée sont valides. Les effets de la cartes sont ensuite appliqués. Cette fonction appelle validerJouer(), puis checkVictory() et tourSuivant().
+- **validerJouer(joueur, carteJouee, emplacement)** : _joueur : objet Joueur, carteJouee : objet Carte, emplacement : 0 ou 1._ Historise la carte jouée (Joueur[3] et [4]) et vide son emplacement source.
 
 # Communications client-server

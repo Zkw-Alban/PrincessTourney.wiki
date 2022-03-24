@@ -34,7 +34,7 @@ La librairie socket.io utilise un système de type de message. Lorsqu'un message
 Pour que ce type de communication soit réceptionné, il faut que l'autre côté écoute avec la commande _socket.on('piocher', (objet) => {<écrire sa fonction>})_. On peut à tout moment créer de nouveaux types quand de nouvelles actions sont implémentées.
 
 Ci-dessous les types de messages existants :
-- loveLetterChat message : utilisé pour actualisé le chat quand quelqu'un envoie un message
+- loveLetterChat message : utilisé pour actualiser le chat quand quelqu'un envoie un message
 - register : sert à vérifier l'inscription de l'utilisateur quand il rentre son nom (et lui assigne un rôle dans le jeu)
 - startNewGame : envoie l'information qu'une nouvelle partie doit se lancer et réinitialise l'affichage du jeu
 - piocher : envoie l'information que le joueur a pioché et renvoie l'état du jeu pour affichage

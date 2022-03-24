@@ -57,7 +57,7 @@ Ci-dessous les types de messages existants :
 - listeDesJoueurs : liste contenant tous les Joueurs et leurs informations.
 ## Serveur
 
-- DECK : Variable contenant la liste des Cartes qu'il reste à piocher dans le paquet.
+- **DECK** : Variable contenant la liste des Cartes qu'il reste à piocher dans le paquet.
 - **shuffle(array)** : _array : DECK_. Mélange le deck selon l'algorithme de Fisher-Yates.
 - **initDeck()** : réinitialise le DECK avec les 21 cartes à l'intérieur et renvoie le DECK mélangé dans la variable globale DECK. Utilisé lorsqu'une nouvelle partie est lancée.
 - **tourSuivant()** : une fois qu'un joueur a achevé son tour, vérifie qui est le prochain joueur à jouer et met  à jour la variable globale tourActuel. tourActuel contient un objet Joueur.
@@ -69,7 +69,7 @@ Ci-dessous les types de messages existants :
 - **validerJouer(joueur, carteJouee, emplacement)** : _joueur : objet Joueur, carteJouee : objet Carte, emplacement : 0 ou 1._ Historise la carte jouée (Joueur[3] et [4]) et vide son emplacement source.
 - **newGame(nbJoueurs)** : _nbJoueurs : nombre entier (non utilisé pour le moment)._ Commence une nouvelle partie en réinitialisant toutes les variables.
 - **getPlayerFromName(name)** : _name : nom du joueur en chaîne de caractères._ Retrouve l'id du Joueur associé au nom qu'on passe en paramètre.
-- listeJoueurs : Variable globale contenant l'état du jeu (l'état de tous joueurs et leur main, historique, etc.).
-- winner : Nom du joueur qui gagne la partie. Cette variable est remplie lorsqu'un vainqueur est désigné.
-- carteEnlevee : Au début de la partie, une Carte est enlevée du DECK et stockée dans cette variable pour représenter le fait qu'elle soit mise de côté.
-- tourActuel : objet Joueur correspondant au Joueur à qui c'est le tour de jouer.
+- **listeJoueurs** : Variable globale contenant l'état du jeu (l'état de tous joueurs et leur main, historique, etc.).
+- **winner** : Nom du joueur qui gagne la partie. Cette variable est remplie lorsqu'un vainqueur est désigné.
+- **carteEnlevee** : Au début de la partie, une Carte est enlevée du DECK et stockée dans cette variable pour représenter le fait qu'elle soit mise de côté.
+- **tourActuel** : objet Joueur correspondant au Joueur à qui c'est le tour de jouer.

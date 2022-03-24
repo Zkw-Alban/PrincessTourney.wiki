@@ -1,3 +1,5 @@
+La solution a été construite sous Visual Studio 2019.
+
 # Objets
 Tous les objets décris ci-dessous sont en réalité des tableaux. Chaque entrée de ces tableaux a une signification particulière dont le sens doit être gardé. Dans ce Guide, lorsqu'on parlera d'un objet Joueur ou Carte, la première lettre sera en majuscule.
 ## Joueurs

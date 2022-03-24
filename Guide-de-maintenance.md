@@ -1,5 +1,5 @@
 # Objets
-Tous les objets décris ci-dessous sont en réalité des tableaux. Chaque entrée de ces tableaux a une signification particulière dont le sens doit être gardé.
+Tous les objets décris ci-dessous sont en réalité des tableaux. Chaque entrée de ces tableaux a une signification particulière dont le sens doit être gardé. Dans ce Guide, lorsqu'on parlera d'un objet Joueur ou Carte, la première lettre sera en majuscule.
 ## Joueurs
 L'état du jeu est contrôlé par un tableau représentant les joueurs. C'est ce tableau (listeJoueurs) qui est envoyé aux clients pour qu'ils puissent actualiser le jeu. Il y a un grand tableau contenant tous les joueurs de partie. Chaque joueur est définit par 7 attributs :
 - id du joueur (allant de 0 à 4)
